@@ -4,11 +4,12 @@
 
 Daily Mass reading citations from the official USCCB English RSS feed—pure Python, no API key, no browser, no separate service.
 
+[![Latest release](https://img.shields.io/github/v/release/andrewtryder/ha-usccb-daily-readings?style=flat-square)](https://github.com/andrewtryder/ha-usccb-daily-readings/releases/latest)
 [![Validation on main](https://img.shields.io/github/actions/workflow/status/andrewtryder/ha-usccb-daily-readings/validate.yml?branch=main&style=flat-square&label=validation)](https://github.com/andrewtryder/ha-usccb-daily-readings/actions/workflows/validate.yml)
 [![License](https://img.shields.io/github/license/andrewtryder/ha-usccb-daily-readings?style=flat-square)](LICENSE)
 [![HACS custom integration](https://img.shields.io/badge/HACS-Custom-orange?style=flat-square)](https://my.home-assistant.io/redirect/hacs_repository/?owner=andrewtryder&repository=ha-usccb-daily-readings&category=integration)
 
-## Features
+## What can I do with it?
 
 - Official source: [USCCB daily readings RSS](https://bible.usccb.org/readings.rss)
 - One service device with six sensors (celebration, readings, psalm, acclamation, gospel)
@@ -17,21 +18,21 @@ Daily Mass reading citations from the official USCCB English RSS feed—pure Pyt
 - Refreshes at local midnight and retries hourly until today's readings appear
 - No account, credentials, or extra Python packages at runtime
 
-## Requirements
+## Requirements and compatibility
 
 - Home Assistant **2025.2.0** or newer
 - HACS, or the Home Assistant **Marketplace** on **2026.11+**
 
-## Install with HACS
+## Install with HACS or Home Assistant Marketplace
 
 [![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=andrewtryder&repository=ha-usccb-daily-readings&category=integration)
 
-1. Add this repository as a custom integration in HACS (Integration category).
+1. Click the **Open your Home Assistant instance** button above (backwards compatible: opens **HACS** on earlier versions and the built-in **Home Assistant Marketplace** on **2026.11+**), or manually add `https://github.com/andrewtryder/ha-usccb-daily-readings` as a custom repository in the **Integration** category.
 2. Install **USCCB Daily Readings** and restart Home Assistant.
 
 Manual install: copy `custom_components/usccb_daily_readings` into your configuration directory and restart.
 
-## Setup
+## First-time setup
 
 [![Open your Home Assistant instance and start setting up USCCB Daily Readings.](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=usccb_daily_readings)
 
@@ -47,7 +48,7 @@ Manual install: copy `custom_components/usccb_daily_readings` into your configur
 
 Changes apply immediately without reinstalling or restarting Home Assistant. Existing installations without this option keep citation-only behavior after upgrade.
 
-## Sensors
+## What you'll see in Home Assistant
 
 | Entity | State |
 |--------|--------|
@@ -175,6 +176,15 @@ uv run --locked pytest
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md).
 
-## License
+## More documentation
 
-MIT — see [LICENSE](LICENSE). USCCB reading text remains subject to USCCB copyright.
+- [Contributing and development](CONTRIBUTING.md)
+- [Security policy](SECURITY.md)
+- [Third-party notices](THIRD_PARTY_NOTICES.md)
+- [Changelog](CHANGELOG.md)
+
+## Support and license
+
+Open a [GitHub issue](https://github.com/andrewtryder/ha-usccb-daily-readings/issues) for reproducible problems. This unofficial community project is not affiliated with or endorsed by the USCCB. Distributed under the [MIT License](LICENSE); USCCB reading text remains subject to USCCB copyright.
+
+If this integration is useful to you, you can support its development on [GitHub Sponsors](https://github.com/sponsors/andrewtryder) or [Ko-fi](https://ko-fi.com/andrewtryder).
