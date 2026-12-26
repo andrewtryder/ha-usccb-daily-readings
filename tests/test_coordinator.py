@@ -71,3 +71,33 @@ async def test_coordinator_missing_today(hass, aioclient_mock) -> None:
         assert coordinator.data is None
         assert isinstance(coordinator.last_exception, UpdateFailed)
         assert "not yet available" in str(coordinator.last_exception)
+
+
+@pytest.mark.asyncio
+async def test_coordinator_skips_index_only_feast_entry(hass, aioclient_mock) -> None:
+    """Treat an index-only feast entry with no reading sections as unavailable."""
+    fixture = Path(__file__).parent / "fixtures" / "rss" / "multi_mass_feast.xml"
+    aioclient_mock.get(
+        "https://bible.usccb.org/readings.rss",
+        status=200,
+        content=load_fixture_bytes(fixture),
+        headers={"Content-Type": "application/rss+xml; charset=utf-8"},
+    )
+    with patch.object(
+        dt_util,
+        "now",
+        return_value=dt_util.as_local(
+            datetime(2026, 5, 25, 12, 0, tzinfo=timezone.utc)
+        ),
+    ):
+        config_entry = MockConfigEntry(
+            domain=DOMAIN, title="USCCB", data={}, unique_id="usccb"
+        )
+        config_entry.add_to_hass(hass)
+        coordinator = DailyReadingsCoordinator(
+            hass, config_entry, USCCBClient(async_get_clientsession(hass))
+        )
+        await coordinator.async_refresh()
+        assert not coordinator.last_update_success
+        assert coordinator.data is None
+        assert isinstance(coordinator.last_exception, UpdateFailed)

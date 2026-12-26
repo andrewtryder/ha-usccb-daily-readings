@@ -16,6 +16,7 @@ from .models import (
     MemorialLink,
     ReadingSection,
     ScriptureCitation,
+    SectionType,
     section_type_from_header,
 )
 
@@ -23,6 +24,10 @@ _LOGGER = logging.getLogger(__name__)
 
 _READINGS_URL_RE = re.compile(
     r"/bible/readings/(?P<month>\d{2})(?P<day>\d{2})(?P<year>\d{2})",
+    re.IGNORECASE,
+)
+_READINGS_VARIANT_RE = re.compile(
+    r"/bible/readings/\d{6}(?:-(?P<variant>[^./?#]+))?",
     re.IGNORECASE,
 )
 _BIBLE_LINK_RE = re.compile(r"/bible/([^/?#]+)", re.IGNORECASE)
@@ -260,9 +265,51 @@ def parse_feed(xml_bytes: bytes) -> UsccbFeed:
     )
 
 
+def _has_reading_sections(mass: DailyMass) -> bool:
+    """Return True when the Mass item contains at least one reading section."""
+    return bool(mass.sections) and any(
+        section.section_type != SectionType.UNKNOWN for section in mass.sections
+    )
+
+
+def _variant_rank(mass: DailyMass) -> int:
+    """Rank multi-Mass feast variants deterministically, preferring the Day Mass."""
+    match = _READINGS_VARIANT_RE.search(mass.source_url)
+    variant = (match.group("variant") or "").lower() if match else ""
+    title = mass.celebration.lower()
+
+    if variant == "day" or "during the day" in title:
+        return 0
+    if variant == "":
+        return 1
+    if variant == "dawn" or "dawn" in title:
+        return 2
+    if variant == "night" or "night" in title or "midnight" in title:
+        return 3
+    if variant.startswith("vigil") or "vigil" in title:
+        return 5
+    return 4
+
+
+def _mass_priority(mass: DailyMass) -> tuple[int, int, int, int, str, str]:
+    """Sort key for choosing one valid Mass when a date has multiple items."""
+    return (
+        0 if mass.section_by_type(SectionType.GOSPEL) is not None else 1,
+        0 if mass.first_reading() is not None else 1,
+        _variant_rank(mass),
+        -len(mass.sections),
+        mass.source_url.lower(),
+        mass.celebration.lower(),
+    )
+
+
 def mass_for_date(feed: UsccbFeed, target: date) -> DailyMass | None:
-    """Return the daily Mass matching a calendar date."""
-    for mass in feed.items:
-        if mass.date == target:
-            return mass
-    return None
+    """Return the best valid daily Mass with reading sections for a date."""
+    candidates = [
+        mass
+        for mass in feed.items
+        if mass.date == target and _has_reading_sections(mass)
+    ]
+    if not candidates:
+        return None
+    return min(candidates, key=_mass_priority)
