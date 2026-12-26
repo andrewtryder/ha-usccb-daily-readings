@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import re
 from dataclasses import dataclass, field
 from datetime import date
 from enum import StrEnum
@@ -48,15 +49,16 @@ def section_type_from_header(header: str) -> SectionType:
     return SectionType.UNKNOWN
 
 
+_READING_2_RE = re.compile(r"\breading\s+(?:2|ii|two)\b", re.IGNORECASE)
+_READING_1_RE = re.compile(r"\breading\s+(?:1|i|one)\b", re.IGNORECASE)
+
+
 def reading_number_from_header(header: str) -> int | None:
     """Extract Reading 1 / Reading 2 style numbering when present."""
-    lower = header.lower()
-    for marker in ("reading 1", "reading i", "reading one"):
-        if marker in lower:
-            return 1
-    for marker in ("reading 2", "reading ii", "reading two"):
-        if marker in lower:
-            return 2
+    if _READING_2_RE.search(header):
+        return 2
+    if _READING_1_RE.search(header):
+        return 1
     return None
 
 
