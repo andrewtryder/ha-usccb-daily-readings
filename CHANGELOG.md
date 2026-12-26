@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.2](https://github.com/andrewtryder/ha-usccb-daily-readings/compare/v0.2.1...v0.2.2) (2026-12-26)
+
+
+### Bug Fixes
+
+* parse Roman numeral Reading II headers accurately ([#20](https://github.com/andrewtryder/ha-usccb-daily-readings/issues/20)) ([13185c9](https://github.com/andrewtryder/ha-usccb-daily-readings/commit/13185c9c603ddf9eb00910748099145c073a2639))
+
 ## [0.2.1](https://github.com/andrewtryder/ha-usccb-daily-readings/compare/v0.2.0...v0.2.1) (2026-12-26)
 
 
