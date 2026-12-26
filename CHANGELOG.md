@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/andrewtryder/ha-usccb-daily-readings/compare/v0.2.0...v0.2.1) (2026-12-26)
+
+
+### Bug Fixes
+
+* select valid Mass with reading sections on multi-Mass feast days ([#18](https://github.com/andrewtryder/ha-usccb-daily-readings/issues/18)) ([ffa729d](https://github.com/andrewtryder/ha-usccb-daily-readings/commit/ffa729d93758c12d88756e28ba44d32f2327aca6))
+
 ## [0.2.0](https://github.com/andrewtryder/ha-usccb-daily-readings/compare/v0.1.0...v0.2.0) (2026-11-24)
 
 
