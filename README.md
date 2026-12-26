@@ -154,7 +154,7 @@ Reading citations remain in state history. Attributes that can contain full scri
 
 ## Update behavior
 
-Readings are selected using Home Assistant's configured time zone. The integration matches today's liturgical date to the feed item link (`MMDDYY`). If today's readings are not yet in the RSS window, sensors stay **unavailable** until the next hourly retry—yesterday's text is never shown as today's.
+Readings are selected using Home Assistant's configured time zone. The integration matches today's liturgical date to the feed item link (`MMDDYY`). On multi-Mass feast days (such as Christmas or Pentecost) where the USCCB RSS feed includes an index entry alongside Vigil, Night, Dawn, and Day Masses, index entries without reading sections are skipped and a valid Mass is selected deterministically (preferring Mass during the Day when present). If today's readings are not yet in the RSS window (or only an index entry without readings is published), sensors stay **unavailable** until the next hourly retry—yesterday's text is never shown as today's.
 
 Publication timing varies; do not rely on a fixed early-morning Eastern schedule.
 

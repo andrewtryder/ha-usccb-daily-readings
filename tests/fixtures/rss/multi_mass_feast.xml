@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>USCCB Daily Readings</title>
+    <link>https://bible.usccb.org/bible/readings</link>
+    <description>New American Bible Revised Edition</description>
+    <language>en</language>
+    <copyright>Synthetic fixture for regression testing only.</copyright>
+    <item>
+      <title>Pentecost Sunday</title>
+      <link>https://bible.usccb.org/bible/readings/052426.cfm</link>
+      <pubDate>Sun, 24 May 2026 04:30:00 EDT</pubDate>
+      <description>
+&lt;p&gt;Synthetic feast index with links only:&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://bible.usccb.org/bible/readings/052426-Vigil-Extended.cfm"&gt;Vigil Extended&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://bible.usccb.org/bible/readings/052426-Vigil.cfm"&gt;Vigil&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://bible.usccb.org/bible/readings/052426-Day.cfm"&gt;Day&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+      </description>
+    </item>
+    <item>
+      <title>Pentecost Sunday Vigil Extended</title>
+      <link>https://bible.usccb.org/bible/readings/052426-Vigil-Extended.cfm</link>
+      <pubDate>Sun, 24 May 2026 04:30:00 EDT</pubDate>
+      <description>
+&lt;h4&gt;Reading 1 &lt;a href="https://bible.usccb.org/bible/genesis/11?1"&gt;Genesis 11:1-9&lt;/a&gt;&lt;/h4&gt;
+&lt;div class="poetry"&gt;&lt;p&gt;Synthetic extended vigil reading.&lt;/p&gt;&lt;/div&gt;
+&lt;h4&gt;Gospel &lt;a href="https://bible.usccb.org/bible/john/7?37"&gt;John 7:37-39&lt;/a&gt;&lt;/h4&gt;
+&lt;div class="poetry"&gt;&lt;p&gt;Synthetic extended vigil gospel.&lt;/p&gt;&lt;/div&gt;
+      </description>
+    </item>
+    <item>
+      <title>Pentecost Sunday Vigil</title>
+      <link>https://bible.usccb.org/bible/readings/052426-Vigil.cfm</link>
+      <pubDate>Sun, 24 May 2026 04:30:00 EDT</pubDate>
+      <description>
+&lt;h4&gt;Reading 1 &lt;a href="https://bible.usccb.org/bible/genesis/11?1"&gt;Genesis 11:1-9&lt;/a&gt;&lt;/h4&gt;
+&lt;div class="poetry"&gt;&lt;p&gt;Synthetic vigil reading.&lt;/p&gt;&lt;/div&gt;
+&lt;h4&gt;Responsorial Psalm &lt;a href="https://bible.usccb.org/bible/psalms/104?1"&gt;Psalm 104:1-2&lt;/a&gt;&lt;/h4&gt;
+&lt;div class="poetry"&gt;&lt;p&gt;Synthetic vigil psalm.&lt;/p&gt;&lt;/div&gt;
+&lt;h4&gt;Gospel &lt;a href="https://bible.usccb.org/bible/john/7?37"&gt;John 7:37-39&lt;/a&gt;&lt;/h4&gt;
+&lt;div class="poetry"&gt;&lt;p&gt;Synthetic vigil gospel.&lt;/p&gt;&lt;/div&gt;
+      </description>
+    </item>
+    <item>
+      <title>Pentecost Sunday</title>
+      <link>https://bible.usccb.org/bible/readings/052426-Day.cfm</link>
+      <pubDate>Sun, 24 May 2026 04:30:00 EDT</pubDate>
+      <description>
+&lt;h4&gt;Reading 1 &lt;a href="https://bible.usccb.org/bible/acts/2?1"&gt;Acts 2:1-11&lt;/a&gt;&lt;/h4&gt;
+&lt;div class="poetry"&gt;&lt;p&gt;Synthetic pentecost first reading.&lt;/p&gt;&lt;/div&gt;
+&lt;h4&gt;Responsorial Psalm &lt;a href="https://bible.usccb.org/bible/psalms/104?1"&gt;Psalm 104:1, 24&lt;/a&gt;&lt;/h4&gt;
+&lt;div class="poetry"&gt;&lt;p&gt;Synthetic pentecost psalm.&lt;/p&gt;&lt;/div&gt;
+&lt;h4&gt;Reading 2 &lt;a href="https://bible.usccb.org/bible/1-corinthians/12?3"&gt;1 Corinthians 12:3-7&lt;/a&gt;&lt;/h4&gt;
+&lt;div class="poetry"&gt;&lt;p&gt;Synthetic pentecost second reading.&lt;/p&gt;&lt;/div&gt;
+&lt;h4&gt;Sequence&lt;/h4&gt;
+&lt;div class="poetry"&gt;&lt;p&gt;Synthetic pentecost sequence.&lt;/p&gt;&lt;/div&gt;
+&lt;h4&gt;Gospel &lt;a href="https://bible.usccb.org/bible/john/20?19"&gt;John 20:19-23&lt;/a&gt;&lt;/h4&gt;
+&lt;div class="poetry"&gt;&lt;p&gt;Synthetic pentecost gospel.&lt;/p&gt;&lt;/div&gt;
+      </description>
+    </item>
+    <item>
+      <title>Index Only Day</title>
+      <link>https://bible.usccb.org/bible/readings/052526.cfm</link>
+      <pubDate>Mon, 25 May 2026 04:30:00 EDT</pubDate>
+      <description>
+&lt;h4&gt;Select a Mass&lt;/h4&gt;
+&lt;p&gt;Synthetic menu heading only, no actual reading sections.&lt;/p&gt;
+      </description>
+    </item>
+    <item>
+      <title>Regular Feast Day</title>
+      <link>https://bible.usccb.org/bible/readings/052626-Vigil.cfm</link>
+      <pubDate>Tue, 26 May 2026 04:30:00 EDT</pubDate>
+      <description>
+&lt;h4&gt;Reading 1 &lt;a href="https://bible.usccb.org/bible/isaiah/1?1"&gt;Isaiah 1:1&lt;/a&gt;&lt;/h4&gt;
+&lt;div class="poetry"&gt;&lt;p&gt;Synthetic vigil reading.&lt;/p&gt;&lt;/div&gt;
+&lt;h4&gt;Gospel &lt;a href="https://bible.usccb.org/bible/mark/1?1"&gt;Mark 1:1&lt;/a&gt;&lt;/h4&gt;
+&lt;div class="poetry"&gt;&lt;p&gt;Synthetic vigil gospel.&lt;/p&gt;&lt;/div&gt;
+      </description>
+    </item>
+    <item>
+      <title>Regular Feast Day</title>
+      <link>https://bible.usccb.org/bible/readings/052626.cfm</link>
+      <pubDate>Tue, 26 May 2026 04:30:00 EDT</pubDate>
+      <description>
+&lt;h4&gt;Reading 1 &lt;a href="https://bible.usccb.org/bible/isaiah/2?1"&gt;Isaiah 2:1&lt;/a&gt;&lt;/h4&gt;
+&lt;div class="poetry"&gt;&lt;p&gt;Synthetic regular reading.&lt;/p&gt;&lt;/div&gt;
+&lt;h4&gt;Gospel &lt;a href="https://bible.usccb.org/bible/mark/2?1"&gt;Mark 2:1&lt;/a&gt;&lt;/h4&gt;
+&lt;div class="poetry"&gt;&lt;p&gt;Synthetic regular gospel.&lt;/p&gt;&lt;/div&gt;
+      </description>
+    </item>
+  </channel>
+</rss>
