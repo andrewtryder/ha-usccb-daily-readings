@@ -6,6 +6,7 @@ Daily Mass reading citations from the official USCCB English RSS feed—pure Pyt
 
 [![Latest release](https://img.shields.io/github/v/release/andrewtryder/ha-usccb-daily-readings?style=flat-square)](https://github.com/andrewtryder/ha-usccb-daily-readings/releases/latest)
 [![Validation on main](https://img.shields.io/github/actions/workflow/status/andrewtryder/ha-usccb-daily-readings/validate.yml?branch=main&style=flat-square&label=validation)](https://github.com/andrewtryder/ha-usccb-daily-readings/actions/workflows/validate.yml)
+[![HA compatibility on main](https://github.com/andrewtryder/ha-usccb-daily-readings/actions/workflows/ha-smoketest.yml/badge.svg?branch=main&event=push)](https://github.com/andrewtryder/ha-usccb-daily-readings/actions/workflows/ha-smoketest.yml)
 [![License](https://img.shields.io/github/license/andrewtryder/ha-usccb-daily-readings?style=flat-square)](LICENSE)
 [![HACS custom integration](https://img.shields.io/badge/HACS-Custom-orange?style=flat-square)](https://my.home-assistant.io/redirect/hacs_repository/?owner=andrewtryder&repository=ha-usccb-daily-readings&category=integration)
 
